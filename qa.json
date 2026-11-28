@@ -1,0 +1,58 @@
+[
+	{
+		"feature": "queue-sidebar",
+		"caption": "Reading Queue sidebar view with status tabs, search, priority sorting, word count, reading time, and one-click status updates.",
+		"note": "Research/Distributed Consensus Notes.md",
+		"eval": "(async () => { app.plugins.plugins['vault-reading-queue'].pro.signOut(); app.commands.executeCommandById('vault-reading-queue:open-reading-queue'); await new Promise((r) => setTimeout(r, 900)); return 'ok'; })()",
+		"wait": 900
+	},
+	{
+		"feature": "pro-stats-filter",
+		"caption": "Pro: Reading stats summary card, daily completion streak, progress bars, and time-budget filter pills in the Reading Queue sidebar.",
+		"note": "Research/Distributed Consensus Notes.md",
+		"eval": "(async () => { const p = app.plugins.plugins['vault-reading-queue']; p._origIsPro = p.pro.isPro.bind(p.pro); p.pro.isPro = () => true; app.commands.executeCommandById('vault-reading-queue:open-reading-queue'); p.refreshViews(); await new Promise((r) => setTimeout(r, 900)); return 'ok'; })()",
+		"after": "(async () => { const p = app.plugins.plugins['vault-reading-queue']; if (p._origIsPro) { p.pro.isPro = p._origIsPro; delete p._origIsPro; p.refreshViews(); } return 'ok'; })()",
+		"wait": 900
+	},
+	{
+		"feature": "reading-queue-base",
+		"caption": "Pro: Obsidian Bases Reading Queue tracker showing notes by status, priority, progress, and finished date.",
+		"note": "Reading/Reading Queue.base",
+		"eval": "(async () => { app.workspace.rightSplit.collapse(); return 'ok'; })()",
+		"wait": 900
+	},
+	{
+		"feature": "reading-log",
+		"caption": "Pro: Exported Markdown reading log with completion totals, streak summary, and wikilinks.",
+		"note": "Reading/Reading Log.md",
+		"eval": "(async () => { app.workspace.rightSplit.collapse(); return 'ok'; })()",
+		"wait": 800
+	},
+	{
+		"feature": "settings",
+		"caption": "Settings tab with words per minute, queue tag, sort order, Pro export folder, Pro catalog value card, and What Pro adds demos.",
+		"eval": "(async () => { app.plugins.plugins['vault-reading-queue'].pro.signOut(); app.setting.open(); app.setting.openTabById('vault-reading-queue'); await new Promise((r) => setTimeout(r, 500)); return 'ok'; })()",
+		"after": "app.setting.close(); 'ok'",
+		"wait": 700
+	},
+	{
+		"feature": "vault-reading-queue",
+		"caption": "Open the Vault Reading Queue sidebar, browse queued notes, inspect the Obsidian Bases tracker, and review the exported Markdown reading log.",
+		"frames": [
+			{
+				"note": "Research/Distributed Consensus Notes.md",
+				"eval": "(async () => { app.commands.executeCommandById('vault-reading-queue:open-reading-queue'); await new Promise((r) => setTimeout(r, 800)); return 'ok'; })()",
+				"hold": 2000
+			},
+			{
+				"note": "Reading/Reading Queue.base",
+				"eval": "(async () => { app.workspace.rightSplit.collapse(); await new Promise((r) => setTimeout(r, 500)); return 'ok'; })()",
+				"hold": 1800
+			},
+			{
+				"note": "Reading/Reading Log.md",
+				"hold": 1800
+			}
+		]
+	}
+]

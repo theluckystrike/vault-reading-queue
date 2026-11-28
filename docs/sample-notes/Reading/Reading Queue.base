@@ -1,0 +1,31 @@
+filters:
+  and:
+    - '!reading_status.isEmpty()'
+properties:
+  reading_status:
+    displayName: Status
+  reading_priority:
+    displayName: Priority
+  reading_progress:
+    displayName: Progress %
+  finished_date:
+    displayName: Finished
+views:
+  - type: table
+    name: Reading Queue
+    order:
+      - file.name
+      - reading_status
+      - reading_priority
+      - reading_progress
+      - finished_date
+  - type: cards
+    name: Active reading
+    filters:
+      and:
+        - 'reading_status != "done"'
+    order:
+      - file.name
+      - reading_status
+      - reading_priority
+      - reading_progress

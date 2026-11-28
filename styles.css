@@ -1,0 +1,229 @@
+.vrq-view {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-2);
+	padding: var(--size-4-3);
+}
+
+.vrq-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-4-2);
+}
+
+.vrq-title {
+	margin: 0;
+	font-size: var(--font-ui-medium);
+}
+
+.vrq-header-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-2);
+}
+
+.vrq-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-2);
+}
+
+.vrq-search-input {
+	flex: 1 1 160px;
+}
+
+.vrq-sort-select {
+	flex: 0 0 auto;
+}
+
+.vrq-body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-2);
+}
+
+.vrq-undo-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-2-2);
+	padding: var(--size-2-3);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	font-size: var(--font-ui-small);
+}
+
+.vrq-stats-card {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+	gap: var(--size-2-2);
+	padding: var(--size-2-3);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+}
+
+.vrq-stat-cell {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+}
+
+.vrq-stat-value {
+	font-weight: var(--font-semibold);
+	font-size: var(--font-ui-medium);
+	color: var(--text-normal);
+}
+
+.vrq-stat-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.vrq-tabs,
+.vrq-budget-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-1);
+}
+
+.vrq-tab,
+.vrq-budget-pill {
+	font-size: var(--font-ui-smaller);
+	padding: var(--size-2-1) var(--size-4-2);
+	border-radius: var(--radius-s);
+}
+
+.vrq-tab.is-active,
+.vrq-budget-pill.is-active {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.vrq-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-2-3);
+}
+
+.vrq-card {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-2-2);
+	padding: var(--size-4-2) var(--size-4-3);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-primary);
+}
+
+.vrq-card-top {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: var(--size-2-2);
+}
+
+.vrq-card-title {
+	background: transparent;
+	border: none;
+	box-shadow: none;
+	padding: 0;
+	min-width: 0;
+	overflow-wrap: anywhere;
+	cursor: pointer;
+	font-weight: var(--font-semibold);
+	color: var(--text-normal);
+	text-align: left;
+}
+
+.vrq-card-title:hover {
+	color: var(--text-accent);
+	text-decoration: underline;
+}
+
+.vrq-badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-1);
+}
+
+.vrq-badge {
+	font-size: var(--font-ui-smaller);
+	padding: 2px var(--size-2-2);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	color: var(--text-muted);
+}
+
+.vrq-badge-reading {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.vrq-prio-high {
+	color: var(--text-error);
+}
+
+.vrq-card-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-3);
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.vrq-progress-row {
+	display: flex;
+	align-items: center;
+	gap: var(--size-2-2);
+}
+
+.vrq-progress-track {
+	flex: 1 1 auto;
+	height: 6px;
+	border-radius: var(--radius-s);
+	background: var(--background-modifier-border);
+	overflow: hidden;
+}
+
+.vrq-progress-fill {
+	height: 100%;
+	background: var(--interactive-accent);
+}
+
+.vrq-card-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-2);
+}
+
+.vrq-btn,
+.vrq-btn-mini {
+	font-size: var(--font-ui-smaller);
+}
+
+.vrq-empty {
+	padding: var(--size-4-4);
+	text-align: center;
+	color: var(--text-muted);
+	border: 1px dashed var(--background-modifier-border);
+	border-radius: var(--radius-m);
+}
+
+.vrq-batch-modal .vrq-modal-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: var(--size-2-2);
+	margin-top: var(--size-4-3);
+}
+
+.vrq-muted,
+.vrq-batch-preview {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
