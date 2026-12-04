@@ -1,11 +1,11 @@
 {
-	"id": "vault-reading-queue",
-	"name": "Vault Reading Queue",
-	"version": "1.0.0",
-	"minAppVersion": "1.13.4",
-	"description": "Track notes to read with word count, reading time, status filters, and quick updates.",
-	"author": "Michael Lip",
-	"authorUrl": "https://github.com/theluckystrike",
-	"fundingUrl": "https://github.com/sponsors/theluckystrike",
-	"isDesktopOnly": false
+  "id": "vault-reading-queue",
+  "name": "Vault Reading Queue",
+  "version": "1.0.1",
+  "minAppVersion": "1.13.4",
+  "description": "Track notes to read with word count, reading time, status filters, and quick updates.",
+  "author": "Michael Lip",
+  "authorUrl": "https://github.com/theluckystrike",
+  "fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+  "isDesktopOnly": false
 }
